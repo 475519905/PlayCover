@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>PlayCover</string>
+	<string>PlayCover WishHUD</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -80,10 +80,8 @@
 	<string>Copyright © PlayCover Community Edition</string>
 	<key>NSSystemAdministrationUsageDescription</key>
 	<string>PlayCover needs to read files to save apps</string>
-	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/PlayCover/PlayCover/update/appcast.xml</string>
-	<key>SUPublicEDKey</key>
-	<string>YzgQIwegeMGJxhosWRn/1IyEeEe385xcKE3cXeewlK0=</string>
+	<key>SUEnableAutomaticChecks</key>
+	<false/>
 	<key>UTExportedTypeDeclarations</key>
 	<array>
 		<dict>
