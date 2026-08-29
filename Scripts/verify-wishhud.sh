@@ -11,6 +11,7 @@ HISTORY="$HOME/Library/Containers/io.playcover.PlayCover.WishHUD/WishHUD/history
 cd "$PLAYTOOLS"
 swift test
 swiftlint lint --quiet
+Scripts/build-wishhud-playtools.sh
 Scripts/verify-wishhud-playtools.sh
 
 cd "$ROOT"
@@ -65,4 +66,3 @@ PY
 fi
 
 echo "WishHUD verification passed: $ARCHIVE"
-
