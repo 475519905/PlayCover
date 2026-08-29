@@ -12,8 +12,9 @@ weapon pull counts at the top of the game window.
 3. Extract `PlayCover-WishHUD.app.zip` directly into `/Applications` and open
    `PlayCover WishHUD.app`.
 4. Launch the existing Chinese Genshin app from its shared application library.
-5. Open Wish History once to provide a fresh temporary authentication key.
-6. The HUD refreshes automatically after cache changes.
+5. Open Wish History once. PlayTools listens to the in-game `WKWebView`
+   navigation request and captures the temporary authentication in memory.
+6. The HUD refreshes automatically when that WebView opens.
 7. Use `Command-Shift-R` to refresh manually.
 8. Use `Command-Shift-G` to show or hide the HUD.
 
@@ -25,6 +26,11 @@ Wish records are stored locally in:
 
 The temporary `authKey` is kept only in memory and is not written to the
 history or settings files.
+
+The HUD is hosted in a transparent high-level UIKit window, so it remains
+visible above the wish-history WebView as well as the normal game view. A
+sanitized diagnostic log containing only stage names and error codes is written
+to `~/Library/Containers/com.miHoYo.Yuanshen/Data/Documents/WishHUD-diagnostic.log`.
 
 ## Roll back
 

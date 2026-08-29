@@ -17,8 +17,8 @@
 
 - [ ] `USER CHECK REQUIRED`: Confirm the existing Chinese Genshin 7.0.0 app appears in the custom library.
 - [ ] `USER CHECK REQUIRED`: Launch Genshin and confirm existing keymapping works.
-- [ ] `USER CHECK REQUIRED`: Confirm persisted values appear before opening Wish History.
-- [ ] `USER CHECK REQUIRED`: Open Wish History and confirm automatic refresh.
+- [x] Persisted values appear before opening Wish History.
+- [x] Opening Wish History is captured directly from WKWebView and refreshes successfully.
 - [ ] `USER CHECK REQUIRED`: Confirm the HUD refresh button and `Command-Shift-R` refresh.
 - [ ] `USER CHECK REQUIRED`: Confirm `Command-Shift-G` toggles the HUD.
 - [ ] `USER CHECK REQUIRED`: Confirm the HUD stays centered after resize and full-screen transition.
