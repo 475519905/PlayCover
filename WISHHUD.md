@@ -29,7 +29,7 @@ history or settings files.
 
 The HUD is hosted in a transparent high-level UIKit window, so it remains
 visible above the wish-history WebView as well as the normal game view. A
-sanitized diagnostic log containing only stage names and error codes is written
+diagnostic log containing only stage names and error codes is written
 to `~/Library/Containers/com.miHoYo.Yuanshen/Data/Documents/WishHUD-diagnostic.log`.
 
 ## Roll back
